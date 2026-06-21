@@ -1,0 +1,57 @@
+{
+  "_comment": "Public API response examples. Production returns real values.",
+  "detect_text": {
+    "request": { "text": "示例文本" },
+    "response": {
+      "risk_score": 0.0,
+      "confidence": 0.0,
+      "decision": "stub_only",
+      "modality": "text",
+      "explanation": "This public repository exposes API shape only."
+    }
+  },
+  "detect_image": {
+    "request": { "image": "<base64_encoded_image>" },
+    "response": {
+      "risk_score": 0.0,
+      "confidence": 0.0,
+      "decision": "stub_only",
+      "modality": "image",
+      "explanation_cues": {
+        "gradcam_path": null,
+        "fft_path": null,
+        "rule_matches": [],
+        "note": "Visualization examples are provided as report assets only."
+      }
+    }
+  },
+  "detect_audio": {
+    "request": { "audio": "<base64_encoded_audio>" },
+    "response": {
+      "risk_score": 0.0,
+      "confidence": 0.0,
+      "decision": "stub_only",
+      "modality": "audio"
+    }
+  },
+  "detect_video": {
+    "request": { "video": "<base64_encoded_video>" },
+    "response": {
+      "risk_score": 0.0,
+      "average_confidence": 0.0,
+      "confidence_list": [],
+      "decision": "stub_only",
+      "modality": "video"
+    }
+  },
+  "explain": {
+    "request": { "image": "<base64_encoded_image>" },
+    "response": {
+      "gradcam_path": null,
+      "fft_path": null,
+      "rule_matches": [],
+      "similar_cases": [],
+      "note": "Production generation code and model internals are not included."
+    }
+  }
+}

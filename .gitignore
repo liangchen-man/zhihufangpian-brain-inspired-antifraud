@@ -1,0 +1,79 @@
+# .gitignore — 智护防骗 Public Companion Repository
+
+# === Secrets & Credentials ===
+.env
+*.env
+*.key
+*.pem
+secrets/
+credentials/
+
+# === Databases ===
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# === User Uploads & Data ===
+uploads/
+user_data/
+audio_files/
+video_files/
+temp/
+media/
+
+# === Model Weights ===
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.ckpt
+*.bin
+checkpoints/
+weights/
+
+# === Build Artifacts ===
+*.apk
+*.aab
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+_build_work/
+dist/
+*.egg-info/
+
+# === Logs & Cache ===
+logs/
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backups/
+*.cache
+.pytest_cache/
+.mypy_cache/
+
+# === IDE & OS ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === Unity ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+
+# === Other ===
+node_modules/
+venv/
+.venv/
